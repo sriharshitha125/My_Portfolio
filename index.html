@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <h2 class="logo">Kurra <span>Sri Harshitha</span></h2>
+  <nav>
+    <a onclick="showPage('home')" class="active">Home</a>
+    <a onclick="showPage('about')">About</a>
+    <a onclick="showPage('projects')">Projects</a>
+    <a onclick="showPage('skills')">Skills</a>
+    <a onclick="showPage('education')">Education</a>
+    <a onclick="showPage('experience')">Experience</a>
+    <a onclick="showPage('contact')">Contact</a>
+  </nav>
+</header>
+
+<!-- =========================================================================================================================================== -->
+
+<section id="home" class="page home">
+  <!-- LEFT IMAGE -->
+  <div class="image-box">
+    <img src="IMG20241223063905.jpg" alt="profile">
+  </div>
+
+  <!-- RIGHT CONTENT -->
+  <div class="content">
+    <h3>Hey I'm <span>Harshitha</span></h3>
+    <h1>I'm a <span id="typing"></span></h1>
+
+    <div class="icons">
+      <a href="https://github.com/sriharshitha125" target="_blank">
+        <i class="fab fa-github"></i>
+      </a>
+
+      <a href="https://www.linkedin.com/in/sri-harshitha-kurra-5708062b7/" target="_blank">
+        <i class="fab fa-linkedin-in"></i>
+      </a>
+
+      <a href="https://www.instagram.com/sri_harshitha10?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">
+        <i class="fab fa-instagram"></i>
+      </a>
+
+      <a href="https://drive.google.com/file/d/1BpQxmJ6Nbgu1pPJBCIMx7fUsMaNj27WT/view?usp=sharing" download>
+        <i class="fas fa-download"></i>
+      </a>
+    </div>
+
+    <button>Hire me</button>
+  </div>
+
+</section>
+
+<!-- =========================================================================================================================================== -->
+<section id="about" class="page about">
+
+  <div class="about-content">
+    <h2>About <span>Me</span></h2>
+
+    <p>
+      An Integrated M.Tech graduate in Software Engineering, I bring a strong foundation in Python, SQL, and data analytics, 
+      complemented by hands-on experience in applying these skills to solve real-world problems. Currently serving as a Mentor at Kalvium, 
+      I play an active role in guiding learners to build industry-relevant technical capabilities, fostering both conceptual 
+      clarity and practical application. This experience has not only strengthened my technical depth but has also enhanced my 
+      communication, leadership, and mentoring abilities in dynamic learning environments.
+    </p>
+
+    <p>
+      I possess a solid understanding of requirements analysis, system design, and dashboard development, with a proven ability 
+      to translate complex business needs into scalable and efficient technical solutions. My approach is rooted in analytical thinking, 
+      structured problem-solving, and data-driven decision-making, enabling me to deliver solutions that are both technically sound and 
+      aligned with business objectives. I am particularly interested in bridging the gap between business and technology, ensuring that 
+      solutions create measurable value and drive operational efficiency.
+    </p>
+
+    <p>
+      With a keen interest in understanding business processes and leveraging technology to optimize them, 
+      I am actively seeking an entry-level role as a Techno-Functional Consultant or Business Analyst. I am motivated to 
+      contribute to organizations by delivering insightful analysis, improving workflows, and supporting data-informed 
+      strategies that lead to impactful, value-oriented outcomes.
+    </p>
+  </div>
+
+  <!-- RIGHT IMAGE -->
+  <div class="about-image">
+    <img src="IMG20241223063905.jpg" alt="profile">
+  </div>
+
+</section>
+
+
+<!-- =========================================================================================================================================== -->
+
+<section id="projects" class="page projects">
+
+  <!-- LEFT CONTENT -->
+  <div class="projects-content">
+    <h2>My <span>Projects</span></h2>
+
+    <div class="project-container">
+
+      <div class="project-card">
+        <h3>IOT-BASEDMULTI-SENSORSYSTEM | REAL-TIMEENVIRONMENTAL MONITORING</h3>
+        <p>
+           Built a system to collect temperature, humidity, gas, and fire sensor data. 
+           Transmitted data to a central host system in real-time.
+        </p>
+      </div>
+
+      <div class="project-card">
+        <h3>SMART FLOOR CLEANING MACHINE | OBSTACLE AVOIDANCE ROBOT</h3>
+        <p>
+           Developed a smart cleaner with a 270° field of view for obstacle detection. Programmed it to change direction dynamically for efficient 
+           cleaning.
+        </p>
+      </div>
+
+      <div class="project-card">
+        <h3>DTMF-BASED ROBOTIC BOAT | HUMAN-LESS OCEAN RESEARCH BOAT</h3>
+        <p>
+           Created a mobile network-controlled robotic boat using DTMF signals.  Used LoRa for transmitting sensor data to a base station.
+        </p>
+      </div>
+
+      <div class="project-card">
+        <h3> RESTAURANT TABLE RESERVATION SYSTEM | MERNSTACKWEB APP</h3>
+        <p>
+            Designed and deployed a full-stack reservation system for booking tables online. Features include selection by date / time / capacity
+            and adding special instructions.
+        </p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- RIGHT IMAGE -->
+  <div class="about-image">
+    <img src="IMG20241223063905.jpg" alt="profile">
+  </div>
+
+</section>
+
+
+<!-- =========================================================================================================================================== -->
+
+<section id="skills" class="page skills">
+
+  <!-- LEFT CONTENT -->
+  <div class="skills-content">
+    <h2>My <span>Skills</span></h2>
+
+    <div class="skills-container">
+
+      <div class="skills-card">
+        <h3>Programming Languages</h3>
+        <p>C, Java, Python, c++</p>
+      </div>
+
+      <div class="skills-card">
+        <h3>Frontend Development</h3>
+        <p>HTML, CSS, JavaScript</p>
+      </div>
+
+      <div class="skills-card">
+        <h3>Database Handles</h3>
+        <p>MongoDB, MySQL</p>
+      </div>
+
+      <div class="skills-card">
+        <h3>Tools</h3>
+        <p>Power BI, Matlab, Tableau, Excel, API-Integrations</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- RIGHT IMAGE -->
+  <div class="about-image">
+    <img src="IMG20241223063905.jpg" alt="profile">
+  </div>
+
+</section>
+
+
+
+<!-- =========================================================================================================================================== -->
+
+<section id="education" class="page education">
+
+  <!-- LEFT CONTENT -->
+  <div class="education-content">
+    <h2>My <span>Education</span></h2>
+
+    <div class="education-table">
+
+      <table>
+        <thead>
+          <tr>
+            <th>Qualification</th>
+            <th>Institution</th>
+            <th>Year </th>
+            <th>Score</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>Integrated M-Tech</td>
+            <td>VIT Amaravati</td>
+            <td>2021 - 2026</td>
+            <td>8.02 CGPA</td>
+          </tr>
+
+          <tr>
+            <td>Intermediate</td>
+            <td>Narayana Jr Collage (MPC)</td>
+            <td>2019 - 2021</td>
+            <td>80.5%</td>
+          </tr>
+
+          <tr>
+            <td>SSC</td>
+            <td>Adhi Shankara School</td>
+            <td>2009 - 2019</td>
+            <td>85%</td>
+          </tr>
+        </tbody>
+
+      </table>
+
+    </div>
+  </div>
+
+  <!-- RIGHT IMAGE -->
+  <div class="about-image">
+    <img src="IMG20241223063905.jpg" alt="profile">
+  </div>
+
+</section>
+
+
+<!-- =========================================================================================================================================== -->
+<section id="experience" class="page experience">
+
+  <!-- LEFT CONTENT -->
+  <div class="projects-content">
+    <h2>My <span>Experience</span></h2>
+
+    <div class="project-container">
+
+      <div class="project-card">
+        <h4>Kalvium • 2025 - current</h4>
+        <h3>Technical Mentor Intern</h3>
+        <p>
+          Guided students in C, C++, Java, Python and Stimulative Work. Helped them understand core programming 
+          concepts and improve problem-solving skills through practical examples and mentoring.
+        </p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- RIGHT IMAGE -->
+  <div class="about-image">
+    <img src="IMG20241223063905.jpg" alt="profile">
+  </div>
+
+</section>
+
+
+
+<!-- =========================================================================================================================================== -->
+<section id="contact" class="page contact">
+
+  <!-- LEFT: FORM -->
+  <div class="contact-left">
+    <h2>Contact <span>Me</span></h2>
+
+    <form>
+      <div class="input-group">
+        <input type="text" placeholder="First Name" required>
+        <input type="text" placeholder="Last Name" required>
+      </div>
+
+      <input type="email" placeholder="Email" required>
+
+      <button type="submit">Contact Me</button>
+    </form>
+  </div>
+
+  <!-- RIGHT: DETAILS -->
+  <div class="contact-right">
+    <h3>Get in Touch</h3>
+
+    <p><strong>Email:</strong> harshitha2552004@gmail.com</p>
+    <p><strong>Phone:</strong> +91 6303371411</p>
+
+    <div class="icons">
+      <a href="https://github.com/sriharshitha125" target="_blank">
+        <i class="fab fa-github"></i>
+      </a>
+
+      <a href="https://www.linkedin.com/in/sri-harshitha-kurra-5708062b7/" target="_blank">
+        <i class="fab fa-linkedin-in"></i>
+      </a>
+
+      <a href="https://www.instagram.com/sri_harshitha10?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">
+        <i class="fab fa-instagram"></i>
+      </a>
+
+      <a href="https://drive.google.com/file/d/1BpQxmJ6Nbgu1pPJBCIMx7fUsMaNj27WT/view?usp=sharing" download>
+        <i class="fas fa-download"></i>
+      </a>
+    </div>
+  </div>
+
+</section>
+
+
+<script src="script.js"></script>
+</body>
+</html>
